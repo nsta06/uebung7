@@ -5,12 +5,12 @@ public class Mensch {
 	    public int gebJahr;
 	    public int alter;
 
-	    public void setName(String n) {
-	        this.name = n;
+	    public void setName(String name) {
+	        this.name = name;
 	    }
 
-	    public void setGebJahr(int j) {
-	        this.gebJahr = j;
+	    public void setGebJahr(int jahr) {
+	        this.gebJahr = jahr;
 	    }
 
 	    public void setAlter() {
